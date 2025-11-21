@@ -1,0 +1,31 @@
+{
+  "name": "cortex-project-indexer",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/mariandotg/cortex-project-indexer#readme",
+  "bugs": {
+    "url": "https://github.com/mariandotg/cortex-project-indexer/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mariandotg/cortex-project-indexer.git"
+  },
+  "license": "MIT",
+  "author": "Mariano Guillaume",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@langchain/community": "^1.0.4",
+    "@langchain/google-genai": "^1.0.3",
+    "chromadb-client": "^2.4.6",
+    "commander": "^14.0.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "langchain": "^1.0.6",
+    "tree-sitter": "^0.25.0",
+    "typescript": "^5.9.3"
+  }
+}
